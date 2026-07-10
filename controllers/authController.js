@@ -4,18 +4,12 @@ exports.login = async (req, res) => {
 
     const { username, password } = req.body;
 
-    console.log("Username:", username);
-    console.log("Password:", password);
-
     const { data, error } = await supabase
         .from("admins")
         .select("*")
         .eq("username", username)
         .eq("password", password)
         .single();
-
-    console.log("Data:", data);
-    console.log("Error:", error);
 
     if (error || !data) {
         return res.status(401).json({
@@ -24,7 +18,7 @@ exports.login = async (req, res) => {
         });
     }
 
-    // TAMBAHAN SESSION 
+    // Simpan session
     req.session.admin = {
         id: data.id,
         username: data.username
@@ -37,7 +31,7 @@ exports.login = async (req, res) => {
 
 };
 
-// LOGOUT 
+// Logout
 exports.logout = (req, res) => {
 
     req.session.destroy((err) => {
