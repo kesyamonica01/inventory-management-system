@@ -1,0 +1,186 @@
+body{
+    background: #eef2f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    box-shadow: 0 4px 15px rgba(0,0,0,.15);
+}
+
+/* Card */
+.card{
+    border: none;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+.card-header{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Form */
+.form-control{
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.form-control:focus{
+    box-shadow: 0 0 0 .2rem rgba(13,110,253,.15);
+}
+
+/* Tombol */
+.btn{
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.btn:hover{
+    transform: scale(1.03);
+}
+
+/* Tabel */
+.table{
+    margin-bottom: 0;
+}
+
+.table thead{
+    text-align: center;
+}
+
+.table tbody td{
+    vertical-align: middle;
+}
+
+.table tbody tr:hover{
+    background: #f5f9ff;
+}
+
+/* Badge stok */
+.badge-stock{
+    background: #198754;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+/* Card Statistik */
+#totalBarang,
+#totalStok,
+#totalKategori{
+    font-size: 36px;
+    font-weight: bold;
+}
+
+/* Search */
+#search{
+    border-radius: 30px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .card{
+        margin-bottom:20px;
+    }
+
+    #search{
+        width:100% !important;
+        margin-top:10px;
+    }
+
+}
+
+/* ================= LOGIN ================= */
+
+.left-panel{
+
+    background: linear-gradient(135deg,#0d6efd,#4e8cff);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.left-panel .content{
+
+    width:70%;
+
+}
+
+.left-panel h1{
+
+    font-size:48px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.left-panel p{
+
+    font-size:18px;
+
+    margin-bottom:40px;
+
+}
+
+.feature{
+
+    font-size:20px;
+
+    margin-bottom:18px;
+
+}
+
+.login-card{
+
+    width:420px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.login-card h2{
+
+    font-weight:bold;
+
+}
+
+.form-control{
+
+    height:50px;
+
+    border-radius:10px;
+
+}
+
+.btn-primary{
+
+    height:50px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+}
